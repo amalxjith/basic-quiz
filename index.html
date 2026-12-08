@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Application Header -->
+    <header class="header">
+      <h2>Quizly</h2>
+      <p>LEARN SOMETHING NEW</p>
+    </header>
+
+    <!-- Main Quiz Container -->
+    <main class="quiz-container">
+      <!-- Start Screen -->
+      <section id="start-screen">
+        <h1>Ready to test your knowledge?</h1>
+
+        <p>Take a quick challenge, beat the clock and see how much you know.</p>
+
+        <div class="quiz-info">
+          <span>10 Questions</span>
+          <span>10 Seconds Per Question</span>
+        </div>
+
+        <button id="start-btn">Start Quiz</button>
+      </section>
+
+      <!-- Quiz Screen -->
+      <section id="quiz-screen" hidden>
+        <!-- Quiz Header -->
+        <div>
+          <p id="question-count">Question 1 of 10</p>
+          <p>Time: <span id="timer">10</span> seconds</p>
+        </div>
+
+        <!-- Question -->
+        <div>
+          <h2 id="question-text">Question will appear here</h2>
+        </div>
+
+        <!-- Answer Options -->
+        <div id="options-container">
+          <button class="option-btn">Option A</button>
+
+          <button class="option-btn">Option B</button>
+
+          <button class="option-btn">Option C</button>
+
+          <button class="option-btn">Option D</button>
+        </div>
+
+        <!-- Next Button -->
+        <button id="next-btn" hidden>Next Question</button>
+      </section>
+
+      <!-- Result Screen -->
+      <section id="result-screen" hidden>
+        <h1>Quiz Completed!</h1>
+
+        <p>Your final score:</p>
+
+        <h2><span id="final-score">0</span> / 10</h2>
+
+        <p id="result-message">Good job! Keep learning.</p>
+
+        <button id="restart-btn">Play Again</button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
